@@ -16,23 +16,16 @@ const Funfact3 = () => {
 								<i className="tji-star-2"></i>Our evolution
 							</span>
 							<div className="desc mb-60 wow fadeInUp" data-wow-delay="0.3s">
-								"Founded in 2002 by Burdee Ncolase en. our firm started with our
-								great vision to bring innovative solutions of businesses facing
-								unprecedented challenges. That began as a small consultings firm
-								quickly evolved into a trusted partner for companies around the
-								globe . Our journey into began with a simple idea thats offer
-								unparalleled consulting services empower Our core values of
-								integrity, innovation, and excellence guide everything we do
-								leading the wave in consulting's."
+								"Founded in 1999 by Sadik Malik, our firm began with a clear vision — to bridge the gap between skilled professionals and leading Gulf employers. What started as a small recruitment agency has grown into a trusted international partner, providing end-to-end hiring solutions across multiple industries. Guided by our core values of integrity, innovation, and excellence, we continue to empower businesses and individuals to achieve success in the global workforce."
 							</div>
 							<div className="tj-evolute-counter">
 								<div className="counter-item">
-									<FunfactSingle currentValue={93} symbol={"%"} />
-									<span className="sub-title">Complete project</span>
+									<FunfactSingle currentValue={98} symbol={"%"} />
+									<span className="sub-title">Success Rate </span>
 								</div>
 								<div className="counter-item">
-									<FunfactSingle currentValue={20} symbol={"M"} />
-									<span className="sub-title">Reach worldwide</span>
+									<FunfactSingle currentValue={10} symbol={"+"} />
+									<span className="sub-title">Countries Specialisation</span>
 								</div>
 								<div className="counter-item">
 									<FunfactSingle currentValue={8} symbol={".5x"} />
@@ -44,7 +37,7 @@ const Funfact3 = () => {
 					<div className="col-lg-5">
 						<div className="tj-evolute-image hover:shine">
 							<Image
-								src="/images/about/evolute.webp"
+								src="/images/about/evolute-1.png"
 								alt="evolute"
 								width={715}
 								height={650}
@@ -76,23 +69,16 @@ const Funfact3 = () => {
 								<i className="tji-star-2"></i>Our evolution
 							</span>
 							<div className="desc mb-60">
-								"Founded in 2002 by Burdee Ncolase en. our firm started with our
-								great vision to bring innovative solutions of businesses facing
-								unprecedented challenges. That began as a small consultings firm
-								quickly evolved into a trusted partner for companies around the
-								globe . Our journey into began with a simple idea thats offer
-								unparalleled consulting services empower Our core values of
-								integrity, innovation, and excellence guide everything we do
-								leading the wave in consulting's."
+								"Founded in 1999 by Sadik Malik, our firm began with a clear vision — to bridge the gap between skilled professionals and leading Gulf employers. What started as a small recruitment agency has grown into a trusted international partner, providing end-to-end hiring solutions across multiple industries. Guided by our core values of integrity, innovation, and excellence, we continue to empower businesses and individuals to achieve success in the global workforce."
 							</div>
 							<div className="tj-evolute-counter">
 								<div className="counter-item">
-									<FunfactSingle currentValue={93} symbol={"%"} />
-									<span className="sub-title">Complete project</span>
+									<FunfactSingle currentValue={98} symbol={"%"} />
+									<span className="sub-title">Success Rate</span>
 								</div>
 								<div className="counter-item">
-									<FunfactSingle currentValue={20} symbol={"M"} />
-									<span className="sub-title">Reach worldwide</span>
+									<FunfactSingle currentValue={10} symbol={"+"} />
+									<span className="sub-title">Countries Specialisation</span>
 								</div>
 								<div className="counter-item">
 									<FunfactSingle currentValue={8} symbol={".5x"} />
@@ -103,7 +89,7 @@ const Funfact3 = () => {
 					</div>
 					<div className="col-xl-6 col-12">
 						<div className="tj-evolute-image">
-							<img src="/images/about/evolute.webp" alt="evolute" />
+							<img src="/images/about/evolute-1.png" alt="evolute" />
 							<div className="about-video-box style-2">
 								<div className="video-box">
 									<PopupVideo>

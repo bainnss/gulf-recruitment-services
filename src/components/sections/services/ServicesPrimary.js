@@ -1,5 +1,9 @@
 "use client";
 import ServiceCard2 from "@/components/shared/cards/ServiceCard2";
+import ServiceCard3 from "@/components/shared/cards/ServiceCard3";
+import ServiceCard4 from "@/components/shared/cards/ServiceCard4";
+import ServiceCard5 from "@/components/shared/cards/ServiceCard5";
+import ServiceCard6 from "@/components/shared/cards/ServiceCard6";
 import Paginations from "@/components/shared/others/Paginations";
 import usePagination from "@/hooks/usePagination";
 import getALlServices from "@/libs/getALlServices";
@@ -7,7 +11,7 @@ import makeWowDelay from "@/libs/makeWowDelay";
 
 const ServicesPrimary = () => {
 	const items = getALlServices();
-	const limit = 6;
+	const limit = 3;
 	// get pagination details
 	const {
 		currentItems,
@@ -33,13 +37,13 @@ const ServicesPrimary = () => {
 									className="col-lg-4 col-md-6 wow fadeInUp"
 									data-wow-delay={makeWowDelay(idx, 0.1)}
 								>
-									<ServiceCard2 service={item} idx={idx} type={2} />
+									<ServiceCard6 service={item} idx={idx} type={2} />
 								</div>
 						  ))
 						: ""}
 				</div>
 				{/* <!-- post pagination --> */}
-				{totalItemsToShow < totalItems ? (
+				{/* {totalItemsToShow < totalItems ? (
 					<Paginations
 						paginationDetails={{
 							currentItems,
@@ -55,7 +59,7 @@ const ServicesPrimary = () => {
 					/>
 				) : (
 					""
-				)}
+				)} */}
 			</div>
 		</div>
 	);

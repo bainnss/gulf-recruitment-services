@@ -28,7 +28,7 @@ const ServiceCard1 = ({ service, idx, lastItem }) => {
 					</div>
 					<ButtonPrimary
 						text={"Get started"}
-						url={`/services/${id}`}
+						url={`/services`}
 						className={"service-btn"}
 					/>
 				</div>

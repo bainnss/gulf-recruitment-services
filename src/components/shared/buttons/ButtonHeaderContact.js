@@ -15,9 +15,9 @@ const ButtonHeaderContact = ({ type }) => {
 			)}
 
 			{type === 2 ? (
-				"+91 - 98203 68862"
+				"+91 - 9920205555"
 			) : (
-					<span className="text">+91 - 98203 68862</span>
+					<span className="text">+91 - 99202 05555</span>
 			)}
 		</Link>
 	);

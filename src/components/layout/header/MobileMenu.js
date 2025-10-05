@@ -10,7 +10,7 @@ const MobileMenu = () => {
 					<div className="hamburger_top d-flex align-items-center justify-content-between">
 						<div className="hamburger_logo">
 							<Link href="/" className="mobile_logo">
-								<img src="/images/logos/primary-logo.png" alt="Logo" />
+								<img src="/images/logos/logo.png" alt="Logo" />
 							</Link>
 						</div>
 						<div className="hamburger_close">
@@ -20,7 +20,7 @@ const MobileMenu = () => {
 						</div>
 					</div>
 					<div className="hamburger_search">
-						<form method="get" action="#0">
+						{/* <form method="get" action="#0">
 							<button type="submit">
 								<i className="fal fa-search"></i>
 							</button>
@@ -30,7 +30,7 @@ const MobileMenu = () => {
 								name="s"
 								placeholder="Search here"
 							/>
-						</form>
+						</form> */}
 					</div>
 
 					<div className="hamburger_menu">
@@ -43,22 +43,22 @@ const MobileMenu = () => {
 							<div className="contact_item">
 								<span className="subtitle">Email</span>
 								<div className="text">
-									<Link className="link" href="mailto:support@solvior.com">
-										support@solvior.com
+									<Link className="link" href="mailto:sadiqmalik@gulflinkservices.com">
+										sadiqmalik@gulflinkservices.com
 									</Link>
 								</div>
 							</div>
 							<div className="contact_item">
 								<span className="subtitle">Phone</span>
 								<div className="text">
-									<Link className="link" href="tel:000123456789">
-										(000) 123 456 789
+									<Link className="link" href="tel:9920205555">
+										+91 - 99202 05555
 									</Link>
 								</div>
 							</div>
 							<div className="contact_item">
 								<span className="subtitle">Location</span>
-								<div className="text">Santa, United State</div>
+								<div className="text">Mumbai Central, India</div>
 							</div>
 						</div>
 					</div>

@@ -1,4 +1,5 @@
 import Footer from "@/components/layout/footer/Footer";
+import Footer2 from "@/components/layout/footer/Footer2";
 import Header from "@/components/layout/header/Header";
 import Contact5 from "@/components/sections/contacts/Contact5";
 import ContactTop from "@/components/sections/contacts/ContactTop";
@@ -17,7 +18,7 @@ export default function Contact() {
 				<Contact5 />
 				<Cta1 />
 			</main>
-			<Footer footerType={"inner"} />
+			<Footer2 />
 			<ClientWrapper />
 			<TjMagicCursor />
 		</div>

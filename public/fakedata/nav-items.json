@@ -154,7 +154,7 @@
 	{
 		"id": 4,
 		"name": "Portfolios",
-		"path": "/portfolios",
+		"path": "/contact",
 		"submenu": [
 			{
 				"id": 1,
@@ -171,7 +171,7 @@
 	{
 		"id": 5,
 		"name": "Blog",
-		"path": "/blogs"
+		"path": "/contact"
 	},
 	{
 		"id": 6,

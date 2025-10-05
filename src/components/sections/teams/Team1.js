@@ -63,7 +63,7 @@ const Team1 = ({ type }) => {
 				<div className="row rg-30">
 					{currentItems?.length
 						? currentItems.map((item, idx) => (
-								<div key={idx} className="col-xl-3 col-md-6 col-sm-6">
+								<div key={idx} className="col-xl-3 col-md-6 col-sm-6 align-center justify-center">
 									<TeamCard teamMember={item} />
 								</div>
 						  ))

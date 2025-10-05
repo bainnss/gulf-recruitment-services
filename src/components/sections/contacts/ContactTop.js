@@ -14,7 +14,7 @@ const ContactTop = () => {
 						</div>
 					</div>
 				</div>
-				<div className="row rg-30">
+				<div className="row rg-30 justify-content-center">
 					<div className="col-xl-3 col-lg-6 col-sm-6">
 						<div
 							className="contact-item style-2 wow fadeInUp"
@@ -26,10 +26,12 @@ const ContactTop = () => {
 							<h3 className="contact-title">Email us</h3>
 							<ul className="contact-list">
 								<li>
-									<Link href="mailto:solvior@gmail.com">solvior@gmail.com</Link>
+									<Link href="mailto:
+sadiqmalik@gulflinkservices.com">
+										sadiqmalik@gulflinkservices.com</Link>
 								</li>
 								<li>
-									<Link href="mailto:support@gmail.com">support@gmail.com</Link>
+									<Link href="mailto:jabirmalik@gulflinkservices.com">jabirmalik@gulflinkservices.com</Link>
 								</li>
 							</ul>
 						</div>
@@ -45,10 +47,10 @@ const ContactTop = () => {
 							<h3 className="contact-title">Call us</h3>
 							<ul className="contact-list">
 								<li>
-									<Link href="tel:52682145622">+526-8214-5622</Link>
+									<Link href="tel:9920205555">+91 9920205555</Link>
 								</li>
 								<li>
-									<Link href="tel:22635652552">+226-3565-2552</Link>
+									<Link href="tel:2240063662">+22 - 4006 3662</Link>
 								</li>
 							</ul>
 						</div>
@@ -62,10 +64,10 @@ const ContactTop = () => {
 								<i className="tji-location"></i>
 							</div>
 							<h3 className="contact-title">Our Location</h3>
-							<p>993 Renner Burg, West Rond, MT 94251-030</p>
+							<p>Navjivan commericial premises, Mumbai Central - 40008</p>
 						</div>
 					</div>
-					<div className="col-xl-3 col-lg-6 col-sm-6">
+					{/* <div className="col-xl-3 col-lg-6 col-sm-6">
 						<div
 							className="contact-item style-2 wow fadeInUp"
 							data-wow-delay="0.7s"
@@ -85,7 +87,7 @@ const ContactTop = () => {
 								</li>
 							</ul>
 						</div>
-					</div>
+					</div> */}
 				</div>
 			</div>
 		</section>

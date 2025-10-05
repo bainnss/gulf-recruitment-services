@@ -92,7 +92,7 @@ const Contact5 = () => {
 					<div className="col-lg-6">
 						<div className="google-map wow fadeInUp" data-wow-delay="0.3s">
 							<iframe
-								src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d96840.74259815917!2d-74.21035326499913!3d40.66794886378488!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sbd!4v1742025261462!5m2!1sen!2sbd"
+								src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.2254656768896!2d72.8194675!3d18.9656475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ce6cdbf00001%3A0xc820545fc838ba56!2sGulf%20Link%20Services!5e0!3m2!1sen!2sin!4v1759691356745!5m2!1sen!2sin"
 								style={{ border: 0 }}
 								allowFullScreen=""
 								loading="lazy"

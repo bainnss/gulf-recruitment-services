@@ -19,10 +19,10 @@ const ServiceCard6 = ({ service, idx, lastItem }) => {
 
 			<div className="service_content">
 				<h4 className="title">
-					<Link href={`/services/${id}`}>{title}</Link>
+					<Link href={`/contact`}>{title}</Link>
 				</h4>
 
-				<Link className="icon-btn-2 service_btn" href={`/services/${id}`}>
+				<Link className="icon-btn-2 service_btn" href={`/contact`}>
 					<span className="btn-icon">
 						<i className="tji-arrow-right"></i>
 					</span>
