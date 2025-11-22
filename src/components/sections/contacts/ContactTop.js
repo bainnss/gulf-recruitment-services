@@ -14,7 +14,7 @@ const ContactTop = () => {
 						</div>
 					</div>
 				</div>
-				<div className="row rg-30 justify-content-center">
+				<div className="row rg-30 justify-content-center	">
 					<div className="col-xl-3 col-lg-6 col-sm-6">
 						<div
 							className="contact-item style-2 wow fadeInUp"

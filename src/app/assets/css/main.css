@@ -7548,6 +7548,7 @@ a.ui-button:active {
 .tj-about-section .about-bg-images .about-shape-2 img {
   max-width: 74%;
   margin-top: 20px;
+  border-radius: 50%;
 }
 .tj-about-section .about-bg-images .about-shape-3 {
   position: absolute;
